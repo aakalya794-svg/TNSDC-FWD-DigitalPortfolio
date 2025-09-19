@@ -1,0 +1,21 @@
+Here's a simple CSS code:
+body {
+  background-color: #f2f2f2;
+}
+
+h1 {
+  color: blue;
+  text-align: center;
+}
+
+p {
+  font-size: 18px;
+}
+
+This code styles:
+
+1. *Body*: Sets the background color to a light gray.
+2. *Headings*: Sets the color of `h1` elements to blue and centers the text.
+3. *Paragraphs*: Sets the font size of `p` elements to 18 pixels.
+
+You can link this CSS code to an HTML file to see the styles applied!
